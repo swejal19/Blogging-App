@@ -1,0 +1,14 @@
+{
+  "name": "mern-blog-app",
+  "version": "1.0.0",
+  "description": "Full Stack MERN Blogging Application",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "server": "cd backend && npm start",
+    "client": "cd frontend && npm start",
+    "dev": "npm run server & npm run client"
+  },
+  "keywords": ["mern", "blog", "react", "nodejs", "express", "mongodb"],
+  "author": "",
+  "license": "ISC"
+}
